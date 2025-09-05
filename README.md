@@ -231,6 +231,44 @@ docker-hadoop-spark-master/
 └── README.md                      # Documentation
 ```
 
+## 📤 Publier ce projet sur GitHub
+
+Ce dépôt GitHub cible est vide : [`iliassekb/Attack-detection-using-bigdata-tools`](https://github.com/iliassekb/Attack-detection-using-bigdata-tools).
+
+### Étapes (Windows PowerShell)
+
+1. Ouvrir PowerShell dans le dossier racine du projet:
+   `C:\Users\ilias\Downloads\docker-hadoop-spark-master - Copie (3)\docker-hadoop-spark-master - Copie`
+
+2. Initialiser Git (si ce n'est pas déjà fait) et configurer l'identité:
+   ```bash
+   git init
+   git config user.name "Votre Nom"
+   git config user.email "votre.email@example.com"
+   ```
+
+3. Définir la branche par défaut sur `main` et ajouter le dépôt distant:
+   ```bash
+   git branch -M main
+   git remote add origin https://github.com/iliassekb/Attack-detection-using-bigdata-tools.git
+   ```
+
+   - Si le remote existe déjà: `git remote set-url origin https://github.com/iliassekb/Attack-detection-using-bigdata-tools.git`
+
+4. Ajouter et valider les fichiers, puis pousser sur GitHub:
+   ```bash
+   git add .
+   git commit -m "Initial commit: Docker Hadoop Spark platform for attack detection"
+   git push -u origin main
+   ```
+
+### Conseils
+
+- Si une authentification est demandée, utilisez un Personal Access Token (PAT) GitHub comme mot de passe.
+- Pour ignorer des fichiers volumineux/temporaire, ajoutez un `.gitignore` adapté (Docker, Python, notebooks).
+- En cas d'erreur « remote origin already exists », utilisez la commande `git remote set-url` indiquée plus haut.
+- Si de très gros fichiers sont inclus, envisagez Git LFS.
+
 ## 🤝 Contribution
 
 1. Fork le projet
